@@ -1,0 +1,22 @@
+*{
+    background: #19a196;
+}
+
+h1{
+    background: #d3dbda;
+    color: rgb(59, 24, 24);
+}
+
+.kuchbhi{
+    background: #fcffff;
+    color: #cc3a3a;
+}
+
+#submitbutton{
+    background: #cc3a3a;
+    color: rgb(22, 14, 15);
+}   
+
+#name{
+    background:  #c7bfbf;
+}
