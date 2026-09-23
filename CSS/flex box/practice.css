@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    border: 1px solid rgb(12, 11, 11);
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+   
+}
+
+.box{
+    border: 1px solid black;
+    width: 200px;
+    height: 200px;
+    margin: 30px;
+    text-align: center;
+    margin-top: 5%;
+    border-radius: 5px;
+    background: #65f1ce;
+    text-align: center;
+    padding-top: 20px;
+}
+
+
+/* #second{
+    background: #59f199;
+} */
