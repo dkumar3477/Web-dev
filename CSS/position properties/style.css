@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#header{
+    background: #467a65;
+    color: rgb(248, 245, 245);
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    align-items: center;
+    position: sticky;
+    top: 10px;
+}
+
+#menu-items{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+    button{
+        padding: 5px 10px;
+        background: #eaf5f3;
+        border-radius: 1px solid black;
+        border-radius: 5px;
+    }
+}
+
+#ask-me{
+    padding: 5px 10px;
+    background: rgb(255, 0, 0);
+    border: 1px solid black;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    bottom: 30px;
+    right: 40px;
+    position: fixed;
+
+}

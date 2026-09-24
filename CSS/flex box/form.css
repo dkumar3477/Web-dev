@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.personal-outer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px 40px;
+}
+
+
+.last{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+#Language{
+    display: grid;
+    grid-template-columns:auto auto auto auto;
+}
+
+#cheakbox{
+    justify-content: center;
+    justify-content: space-between;
+}
+
+.main-fieldset{
+    border: 1px solid rgb(243, 25, 25);
+}
