@@ -36,5 +36,31 @@
     bottom: 30px;
     right: 40px;
     position: fixed;
-
 }
+
+#section1{
+    display: flex;
+    gap: 20px;
+}
+
+#dp-img-div{
+    width: 50px;
+    height: 30px;
+    position: relative;
+}
+
+#dp-img{
+    width: 200px;
+    height: 30px;
+    width: fit;
+    height: inherit;
+}
+
+#learn-more{
+    padding: 5px 10px;
+    background: rgb(255, 0, 0);
+    border: 1px solid black;
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+}
+

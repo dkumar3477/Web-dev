@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background: #0878ac;
+    border: 1px solid black;
+    display: flex;
+    margin: 150px;
+    padding: 120px;
+    gap: 50px;
+    border-radius: 5px;
+}
+
+.first{
+    margin-top: 110px;
+    padding: 40px;
+    background: white;
+    border: 1px solid  black;
+    width:250px;
+    height: 300px;
+    font-size: medium;
+}
+
+.second{  
+    padding:100px;
+    background: white;
+    border: 1px solid black;
+}
+
+.login1{
+    background:#074ebf;
+    border-radius: 5px;
+    color: white;
+    border: 1px solid #074ebf;
+    width: 220px;
+    height: 30px;
+    padding-left: 0%;
+}
+
+.login2{
+    background:#074ebf;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid #074ebf;
+    width: 80%;
+    height: 30px;
+}
+
+
+#heading{
+    margin:0px;
+    padding: 0;
+}
+
+#heading1{
+   margin: 0;
+}
+
+input{
+    border: none;
+
+}
+.rem{
+    /* gap: 10px; */
+    display: flex;
+}
