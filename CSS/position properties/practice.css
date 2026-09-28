@@ -24,9 +24,10 @@
 }
 
 .second{  
-    padding:100px;
+    padding:90px;
     background: white;
     border: 1px solid black;
+    font-size: medium;
 }
 
 .login1{
@@ -60,6 +61,7 @@
 
 input{
     border: none;
+    text-decoration: underline;
 
 }
 .rem{

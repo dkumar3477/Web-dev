@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.heading{
+    font-size: xx-large;
+    font-weight: 900;
+      font-family: "Black Ops One", system-ui;
+}
+
+.subheading{
+    font-size: large;
+    font-weight: 700;
+    font-style: italic;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+#description span{
+    text-decoration: underline;
+    color: green;
+    font-weight: 400;
+}
+
+main{
+    margin-top: 10px;
+}
+
+.pointer-head{
+    font-size: larger;
+    font-weight: 700;
+}
+
+ul{
+    margin-left:30px ;
+    list-style: "😣";
+}
+
+ol{
+    margin-left: 30px;
+    list-style: lower-greek;
+}
+
+footer{
+    background: rgb(9, 160, 165);
+    color: aliceblue;
+    padding: 5px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100vw;
+}
+
+ol::first-line{
+    background: red;
+}
+
+ol li::last-child{
+    background: #000;
+}
