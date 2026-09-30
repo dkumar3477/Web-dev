@@ -1,0 +1,29 @@
+.dabba{
+    width: 100px;
+    height: 100px;
+    background: #000;
+    position: absolute;
+    animation: dheeraj 5s 2;
+}
+
+@keyframes dheeraj{
+    0%{
+     top: 0;
+     left:0;
+    }
+
+    25%{
+     top: 0;
+     left:50px;
+    }
+
+     75%{
+     top: 50px;
+     left:50px;
+    }
+
+     100%{
+     top: 50;
+     left:0;
+    }
+}
