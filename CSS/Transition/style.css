@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+#hw{
+    width: 400px;
+    height: 2.5rem;
+    border: 1px solid black;
+    overflow: hidden;
+     transition: 2s 1s;
+}
+
+#hw:hover{
+    background: aqua;
+    width: 600px;
+    transition: 2s 1s;
+}
+
+#welcome::before{
+    content: "😎😎😎";
+
+}
+
+#welcome::after{
+    content: "🙄🙄"; 
+}
+
+/* peoperty duration timing  */
