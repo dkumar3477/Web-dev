@@ -109,7 +109,7 @@
     background: #3b6256;
     display: flex;
     overflow: hidden;
-    height: 501px;
+    height: 460px;
 }
 
 .main-content{
@@ -222,6 +222,15 @@
 .chair-3 {
     width: 23%;
     text-align: center;
+}
+
+.chair-1 h4,
+.chair-2 h4,
+.chair-3 h4 {
+    font-weight: 600;
+    margin-top: 10px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
 }
 
 .chair-1 img,
