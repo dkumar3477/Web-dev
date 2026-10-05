@@ -158,8 +158,8 @@ body {
 }
 
 /* White Dots */
-
-.shofa-img{
+ 
+.shofa-img{             /* inside working */ 
     .white-dots{
     position:absolute;
     width:250px;
@@ -170,6 +170,7 @@ body {
     z-index:0;
   }
 }
+
 /* Main Sofa Image */
 
 .main-img {
@@ -258,6 +259,15 @@ body {
 .chair-3 {
     width: 23%;
     text-align: center;
+}
+
+.chair-1:hover,
+.chair-2:hover,
+.chair-3:hover{
+    background: #0000001e;
+    border: 1px solid rgba(0, 0, 0, 0.274);
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 .chair-1 h4,

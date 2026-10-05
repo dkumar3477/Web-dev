@@ -152,6 +152,17 @@
     text-align: center;
 }
 
+.chair-1:hover,
+.chair-2:hover,
+.chair-3:hover,
+.chair-4:hover{
+    background: #0000001e;
+    border: 1px solid rgba(0, 0, 0, 0.274);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
 .chair-1 img,
 .chair-2 img,
 .chair-3 img,
@@ -177,6 +188,18 @@
     margin-top: 100px;
     text-align: center;
 }
+
+.chair-5:hover,
+.chair-6:hover,
+.chair-7:hover,
+.chair-8:hover{
+    height: 345px;
+    background: #0000001e;
+    border: 1px solid rgba(0, 0, 0, 0.274);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
 
 .chair-5 img,
 .chair-6 img,

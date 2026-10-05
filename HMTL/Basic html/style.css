@@ -1,0 +1,22 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.span{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+span{
+    margin-top: 40px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #b42e2e;
+}
+
+span:hover{
+   cursor: pointer;
+}
