@@ -3,10 +3,24 @@
     margin: 0;
 }
 
-.main{
+.header{
     display: flex;
+    justify-content: space-around;
+    position: relative;
+    background: aqua;
+    height: 50px;
 }
 
-.main-content{
-    
+.navbar{
+    margin-top: 15px;
 }
+
+.nav-items ul{
+    display: flex;
+    justify-content: space-between;
+    width: 350px;
+    text-decoration: none;
+    margin-top: 15px;
+    list-style-type: none;
+}
+

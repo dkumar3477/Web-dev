@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Ops+One&family=Grechen+Fuemen&display=swap');
+
+.font-roboto{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#hero-outer{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border: 3px solid red;
+
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#hero-inner{
+    border: 1px solid blue;
+    width: 50%;
+    height: 25%;
+    margin-top: 200px;
+
+    gap: 30px;
+}
