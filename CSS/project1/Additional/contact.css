@@ -570,3 +570,405 @@ body {
 }
 
 
+
+
+@media (max-width: 600px) {
+
+    /* Navigation */
+
+    .nav-items {
+        min-height: auto;
+        padding: 22px 5%;
+        row-gap: 24px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .nav-icons {
+        gap: 18px;
+        margin-left: 10px;
+    }
+
+    .nav-list ul {
+        justify-content: flex-start;
+        gap: 18px 20px;
+    }
+
+    .nav-items ul li a {
+        font-size: 12px;
+    }
+
+    /* Hero */
+
+    .main-page {
+        min-height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 45px 7% 30px;
+        gap: 35px;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .main-content h1 {
+        font-size: 36px;
+    }
+
+    .main-content p {
+        font-size: 14px;
+    }
+
+    .main-content p br {
+        display: none;
+    }
+
+    .main-content button {
+        padding: 12px 21px;
+        font-size: 14px;
+    }
+
+    .btn-2 {
+        margin-left: 5px;
+    }
+
+    .shofa-img {
+        width: 100%;
+        max-width: 480px;
+        align-self: center;
+    }
+
+    .shofa-img .main-img {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .shofa-img .white-dots {
+        width: 40%;
+        right: 0;
+        top: -10px;
+    }
+  }
+
+  /* =========================
+   SOFA IMAGE FIX
+========================= */
+
+.shofa-img {
+    position: relative;
+    width: 55%;
+    min-width: 0;
+    margin: 30px 0 0;
+}
+
+.shofa-img .white-dots {
+    position: absolute;
+    width: 250px;
+    height: 299px;
+    top: -10px;
+    right: 0;
+    left: auto;
+    object-fit: contain;
+    z-index: 0;
+}
+
+.shofa-img .main-img {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/*  meadia qw */
+
+@media (max-width: 600px) {
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+    }
+
+    .nav-items {
+        width: 100%;
+        height: auto;
+        padding: 20px 5%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 22px 10px;
+    }
+
+    .logo {
+        width: auto;
+        margin-left: 0;
+        font-size: 27px;
+    }
+
+    .nav-list {
+        width: 100%;
+        margin-left: 0;
+        order: 3;
+    }
+
+    .nav-items ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px 22px;
+    }
+
+    .nav-items ul li a {
+        font-size: 12px;
+    }
+
+    .nav-list ul li:nth-child(6) a::after {
+        bottom: -6px;
+        height: 3px;
+    }
+
+    .nav-icons {
+        margin: 0;
+        gap: 18px;
+    }
+
+    /* Hero section */
+    .main-page {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 35px 7% 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+        overflow: hidden;
+    }
+
+    .main-content {
+        width: 100%;
+        margin: 0;
+    }
+
+    .main-content h1 {
+        font-size: 34px;
+        margin-bottom: 16px;
+    }
+
+    .main-content p {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 22px;
+    }
+
+    .main-content p br {
+        display: none;
+    }
+
+    .main-content button {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+    .btn-2 {
+        margin-left: 5px;
+    }
+
+    /* Sofa: smaller on mobile */
+    .shofa-img {
+        width: 100%;
+        max-width: 390px;
+        margin: 0 auto;
+    }
+
+    .shofa-img .main-img {
+        width: 100%;
+        max-width: 390px;
+    }
+
+    .shofa-img .white-dots {
+        width: 40%;
+        height: auto;
+        top: -10px;
+        right: 0;
+        left: auto;
+    }
+
+    /* Contact section */
+    .contact-main-page {
+        padding: 45px 6% 50px;
+    }
+
+    .contact-info {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+        margin: 0 auto 45px;
+    }
+
+    .contact-box {
+        width: 100%;
+        align-items: center;
+    }
+
+    .contact-icon {
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+    }
+
+    .contact-box p {
+        margin-left: 15px;
+        font-size: 13px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    /* Contact form */
+    .contact-form {
+        width: 100%;
+    }
+
+    .name-box {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .input-box {
+        width: 100%;
+    }
+
+    .input-box label {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .input-box input {
+        height: 48px;
+        margin-bottom: 16px;
+    }
+
+    .input-box textarea {
+        height: 130px;
+        margin-bottom: 25px;
+    }
+
+    .send-btn {
+        width: auto;
+        min-width: 160px;
+        padding: 0 22px;
+    }
+
+    /* Footer */
+    .footer-main-page {
+        width: 100%;
+        height: auto;
+        padding: 45px 7% 25px;
+    }
+
+    .footer-chair {
+        position: relative;
+        width: 65%;
+        max-width: 230px;
+        top: auto;
+        right: auto;
+        margin: 0 0 25px auto;
+    }
+
+    .newsletter {
+        margin-bottom: 40px;
+    }
+
+    .newsletter h3 {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .newsletter-form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        height: 44px;
+        font-size: 13px;
+    }
+
+    .newsletter-form button {
+        width: 55px;
+        height: 44px;
+    }
+
+    /* Footer content */
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 18px;
+    }
+
+    .footer-about {
+        width: 100%;
+        grid-column: 1 / -1;
+    }
+
+    .footer-about h2 {
+        font-size: 26px;
+        margin-bottom: 14px;
+    }
+
+    .footer-about p {
+        width: 100%;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .social-icons {
+        margin-top: 18px;
+    }
+
+    .footer-links {
+        width: 100%;
+        margin-top: 0;
+        gap: 14px;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Bottom footer */
+    .footer-bottom {
+        margin-top: 35px;
+        padding-top: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footer-bottom p {
+        width: 100%;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .footer-bottom div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer-bottom a {
+        font-size: 12px;
+    }
+}
+
