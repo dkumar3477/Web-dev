@@ -38,7 +38,7 @@ console.log(p/q);
 let m = true;
 let n = false;
 let o = true;
-
+                        
 console.log(m && n);
 console.log(m && o);
 console.log(n && o);
