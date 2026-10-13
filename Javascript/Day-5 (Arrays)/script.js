@@ -17,7 +17,7 @@ const arr1 = ["apple" , "2kg" , " himachal" , 85 , 99.99 , true];
 // var n = arr1.length;
 for(var i=0; i<= arr1.length; i++){
     console.log(arr1);
-}
+}  
 
 console.log(ar1.at(-1));
 
