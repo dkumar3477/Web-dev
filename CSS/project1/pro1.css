@@ -160,7 +160,7 @@ body {
 /* White Dots */
  
 .shofa-img{             /* inside working */ 
-    .white-dots{
+     .white-dots{
     position:absolute;
     width:250px;
     height:299px;
