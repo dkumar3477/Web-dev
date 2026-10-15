@@ -13,7 +13,7 @@ body {
 
 img {
     max-width: 100%;
-}
+} 
 
 
 /* NAVBAR */
@@ -254,6 +254,13 @@ img {
 
 /* CHAIRS SECTION */
 
+.second-main-page{
+    display: flex;
+    margin-top: 100px;
+    margin-left: 50px;
+    margin-bottom: 30px;
+}
+
 .chairs-section {
     min-height: 600px;
     display: flex;
@@ -326,6 +333,16 @@ img {
     font-size: 18px;
     margin-top: 8px;
 }
+
+.chair-1:hover,
+.chair-2:hover,
+.chair-3:hover{
+    background: #0000001e;
+    border: 1px solid rgba(0, 0, 0, 0.274);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
 
 
 /* TESTIMONIAL SECTION */
