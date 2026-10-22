@@ -12,8 +12,17 @@ function addTask() {
   BUTTON.textContent = "Delete";
   BUTTON.onclick = () => LI.remove();
 
+  
+  const BUTTON1 = document.createElement("Edit");
+  BUTTON1.classList.add("btn", "btn-primary", "btn-sm", "ms-3");
+  BUTTON1.textContent = "Edit";
+  BUTTON1.onclick = () => LI.textContent();
+
   LI.appendChild(SPAN);
+
+  LI.appendChild(BUTTON1);
   LI.appendChild(BUTTON);
+
 
   document.getElementById("taskList").appendChild(LI);
 
