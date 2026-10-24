@@ -1,0 +1,14 @@
+#EventBubbling{
+    /* border: 1px solid red; */
+    padding: 10px;
+}
+
+#outer{
+    border: 1px solid black;
+    padding: 5px;
+}
+
+#inner{
+    border: 1px solid black;
+    padding: 5px;
+}
