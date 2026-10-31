@@ -88,3 +88,5 @@ const student = [
     }
   ]
 }]
+
+// both the question are done.............

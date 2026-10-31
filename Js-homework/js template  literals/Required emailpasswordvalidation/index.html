@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+     
+    <div class="form-container">
+      <h2>Student Registration</h2>
+      <form id="registrationForm">
+        <div class="form-group">
+          <label for="fullName">Full Name:</label>
+          <input type="text" id="fullName" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" required />
+          <button type="button" id="checkEmailBtn">Check Email</button>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            required
+            minlength="8"
+            maxlength="20"
+          />
+          <button type="button" id="checkPasswordBtn">Check Password</button>
+        </div>
+      </form>
+    </div>
+
+ 
+    <script src="script.js"></script>
+</body>
+</html>
