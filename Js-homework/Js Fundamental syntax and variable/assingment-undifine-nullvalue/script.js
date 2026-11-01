@@ -22,4 +22,5 @@ const symbol1 = Symbol('id');
 const symbol2 = Symbol('id');
 console.log("comparison result is", symbol1 === symbol2); 
 
-console.log(typeof symbol1 && typeof symbol2);
+console.log("type of sysbol1 is " ,typeof symbol1);
+console.log("tyope of sysbol2 is ",typeof symbol2);
