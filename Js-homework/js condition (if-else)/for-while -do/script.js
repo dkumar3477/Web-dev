@@ -16,3 +16,12 @@ while(i <=5){
     i++;
 }
 
+
+//  2nd answer..........
+
+let num = 10;
+
+do{
+    console.log(num);
+    num ++;
+} while (num < 10);  
