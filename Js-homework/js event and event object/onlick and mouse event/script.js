@@ -5,3 +5,7 @@ function showWelcome(){
 function showCourseRem(){
     alert("Course Reminder");  // here alert will provide the output 
 }
+
+
+//  second  assingnment...........
+
