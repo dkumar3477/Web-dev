@@ -9,3 +9,6 @@ function showCourseRem(){
 
 //  second  assingnment...........
 
+function showDblclick(){
+    console.log("dubble button clicked");
+}
