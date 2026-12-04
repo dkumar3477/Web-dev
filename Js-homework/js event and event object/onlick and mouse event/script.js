@@ -12,3 +12,7 @@ function showCourseRem(){
 function showDblclick(){
     console.log("dubble button clicked");
 }
+
+function mouseDown(){
+    alert("Mouse down");
+}
