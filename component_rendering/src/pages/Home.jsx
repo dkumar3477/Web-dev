@@ -1,19 +1,19 @@
-import Product from "../component/product";
+import Product from "../component/Product";
 
 const Home = () => {
 
-   function selectproduct(productName) {
-     console.log(productName);
-   }
+  function selectProduct(productName) {
+    console.log(productName);
+  }
 
+  return (
+    <>
+      <div>Home</div>
 
-    return (
-        <> 
-         <div>Home</div>
-          <product selectproduct = {selectproduct} pdtName="Laptop" />
-           <product selectproduct = {selectproduct} pdtName="Mobile" />
-        </>
-    );
+      <Product selectProduct={selectProduct} pdtName="Laptop" />
+      <Product selectProduct={selectProduct} pdtName="Mobile" />
+    </>
+  );
 };
 
 export default Home;
