@@ -1,9 +1,13 @@
-import Home from "./pages/Home";
+import Register from "./component/Register";
+import Student from "./component/Student";
+import Home from "./pages/Home"; 
 
 const App = () => {
   return (
     <>
-      <Home />
+      <Home/>
+      <Register/>
+      <Student/>
     </>
   );
 };
