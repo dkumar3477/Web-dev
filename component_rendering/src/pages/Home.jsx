@@ -12,6 +12,7 @@ const Home = () => {
 
       <Product selectProduct={selectProduct} pdtName="Laptop" />
       <Product selectProduct={selectProduct} pdtName="Mobile" />
+      <product selectProduct={selectProduct} pdtName="TV" />
     </>
   );
 };
