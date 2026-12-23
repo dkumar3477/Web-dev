@@ -1,34 +1,47 @@
 import { useState } from "react";
 
 const Login = () => {
+  const [userName, setUserName] = useState("");
+  const [password, setPassword] = useState("");
 
-    const [userName,setUserName] = useState("");
-    const [Password,setPassword] = useState("");
-
-    const handleSubmit = (e) => {
-        e.preventDefault();
-        const LogininDataPacket = {
-            userName : userName,
-            password : password,
-        };
-        console.log("Login Successfull" , LoginDataPAcket);
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const LoginDataPacket = {
+      userName: userName,
+      password: password,
     };
 
+    console.log("Login Successfull", LoginDataPacket);
+  };
 
   return (
     <>
-      <from onSubmit={handleSubmit}/>
-        <input 
-        
-        
-
+      <form onSubmit={handleSubmit}>
+        <input
+          type="text"
+          name="userName"
+          value={userName}
+          placeholder="Enter your UserName"
+          className="border"
+          onChange={(e) => setUserName(e.target.value)}
         />
-      <div>
-         <input type=" " />
-      </div>
-
+        <input
+          type="password"
+          name="password"
+          value={password}
+          placeholder="Your Password"
+          className="border"
+          onChange={(e) => setPassword(e.target.value)}
+        />
+        <button
+          type="submit"
+          className="border py-2 px-5 bg-blue-400 hover:bg-blue-600"
+        >
+          Login
+        </button>
+      </form>
     </>
-  )
-}
+  );
+};
 
 export default Login;
