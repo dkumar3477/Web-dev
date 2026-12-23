@@ -1,4 +1,4 @@
-import Sample from "./components/Sample";
+import Sample from "./Component/Sample";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 
